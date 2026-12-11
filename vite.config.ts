@@ -4,6 +4,7 @@ import { fileURLToPath, URL } from 'node:url';
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  base: '/autocekh-site/',
   plugins: [react()],
   resolve: {
     alias: {
@@ -14,4 +15,3 @@ export default defineConfig({
     exclude: ['lucide-react'],
   },
 });
-
